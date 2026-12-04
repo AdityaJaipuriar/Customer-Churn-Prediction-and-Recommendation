@@ -5,6 +5,7 @@ scikit-learn
 xgboost
 lightgbm
 shap
+numba
 matplotlib
 seaborn
 joblib
